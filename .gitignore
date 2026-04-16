@@ -1,0 +1,7 @@
+# .gitignore 파일 내용
+__pycache__/
+*.pyc
+data/
+miniconda3/
+.DS_Store
+*.sh  # 아까 받은 설치 파일 등
